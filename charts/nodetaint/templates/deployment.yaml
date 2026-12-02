@@ -5,7 +5,7 @@ metadata:
   labels:
     {{- include "nodetaint.labels" . | nindent 4 }}
 spec:
-  replicas: 1
+  replicas: {{ .Values.replicaCount | default 1 }}
   selector:
     matchLabels:
       {{- include "nodetaint.selectorLabels" . | nindent 6 }}
@@ -16,6 +16,7 @@ spec:
         {{- toYaml . | nindent 8 }}
       {{- end }}
       labels:
+        app: {{ include "nodetaint.name" . }}
         {{- include "nodetaint.selectorLabels" . | nindent 8 }}
     spec:
       {{- with .Values.imagePullSecrets }}
