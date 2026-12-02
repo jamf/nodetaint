@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   nodetaint:
   - apiVersion: v2
+    appVersion: v0.0.4
+    created: "2026-12-02T15:39:48.29785308Z"
+    description: A Helm chart for nodetaint controller
+    digest: 4cba4bee98fe36b4b0515d01dfb46572191c72240bb7463ee89b6d3b3ffb49f6
+    name: nodetaint
+    type: application
+    urls:
+    - https://github.com/jamf/nodetaint/releases/download/nodetaint-0.4.0/nodetaint-0.4.0.tgz
+    version: 0.4.0
+  - apiVersion: v2
     appVersion: v0.0.3
     created: "2022-01-20T11:31:13.459710657Z"
     description: A Helm chart for nodetaint controller
@@ -11,4 +21,4 @@ entries:
     urls:
     - https://github.com/jamf/nodetaint/releases/download/nodetaint-0.1.0/nodetaint-0.1.0.tgz
     version: 0.1.0
-generated: "2022-01-20T11:31:13.459724952Z"
+generated: "2026-12-02T15:39:48.297861142Z"
